@@ -1,0 +1,172 @@
+:root {
+    --primary: #ff6600;
+    --muted: #6c6c6c;
+    --bg: #f8f9fa;
+    --card-shadow: rgba(17, 24, 39, 0.06);
+}
+
+
+/* Global */
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: var(--bg);
+    color: #222;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* Brand logo box */
+
+.logo-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--primary), #ff8a33);
+    color: #fff;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(255, 102, 0, 0.18);
+}
+
+
+/* HERO */
+
+.hero-section {
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.35)), url('https://images.unsplash.com/photo-1520975911602-4b4d8c8d2d6a?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 44vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.hero-section h1 {
+    color: #fff;
+    text-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section p {
+    color: #f0f0f0
+}
+
+
+/* Product cards */
+
+.product-card {
+    border: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.product-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Price styling */
+
+.price {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 1.05rem;
+}
+
+
+/* Offer cards */
+
+.offer-card {
+    border: 0;
+    border-radius: 12px;
+    align-items: center;
+    gap: 16px;
+    transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06)
+}
+
+.offer-img {
+    width: 140px;
+    height: 100px;
+    object-fit: cover
+}
+
+
+/* Product detail */
+
+#detalle-zap-1 img {
+    max-height: 480px;
+    object-fit: cover
+}
+
+
+/* Accordion fix (Bootstrap default uses JS — but styling is ok) */
+
+.accordion-button {
+    background: #fff
+}
+
+
+/* Footer */
+
+footer {
+    background: #111
+}
+
+
+/* Responsive tweaks */
+
+@media (max-width:767px) {
+    .hero-section {
+        min-height: 36vh;
+        padding: 40px 0
+    }
+    .product-card img {
+        height: 180px
+    }
+    .offer-img {
+        display: none
+    }
+}
+
+
+/* Forms */
+
+.form-control {
+    border-radius: 8px
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary)
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary)
+}
+
+
+/* Small helpers */
+
+small.text-muted {
+    color: var(--muted)
+}
